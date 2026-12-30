@@ -1,0 +1,40 @@
+{
+  "name": "pre-owned-vehicles",
+  "version": "1.0.1",
+  "description": "Used Vehicle Platform to buy products",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Barani-Kumar-glitch/Used-Vehicle.git"
+  },
+  "keywords": [],
+  "author": "Barani Kumar",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Barani-Kumar-glitch/Used-Vehicle/issues"
+  },
+  "homepage": "https://github.com/Barani-Kumar-glitch/Used-Vehicle#readme",
+  "build": {
+    "appId": "com.barani.usedvehicles",
+    "productName": "Used Vehicles",
+    "files": ["main.js", "build/**/*"],
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.3",
+    "electron-builder": "^25.1.0"
+  }
+}
